@@ -32,7 +32,7 @@
 <body>
 <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective date: November 12, 2026</p>
+    <p class="updated">Effective date: December 9, 2026</p>
 
     <h2>1. Introduction</h2>
     <p>
@@ -43,9 +43,12 @@
 
     <h2>2. The Short Version</h2>
     <p>
-        The App is a fully offline, serverless application. We do not operate any backend servers,
+        The App is a serverless application. We do not operate any backend servers,
         and we do not collect, transmit, store, sell or share your personal data.
-        Everything you create or configure in the App stays on your device.
+        Everything you create or configure in the App stays on your device, and the core
+        features work fully offline. Network access is used only by Google Play Billing
+        (provided by Google) to process in-app purchases and verify licenses, as described in
+        sections 5 and 6 below.
     </p>
 
     <h2>3. Information We Do Not Collect</h2>
@@ -68,7 +71,9 @@
     </ul>
     <p>
         This data is kept in the App's private storage area, is used only to make the App work,
-        and is never uploaded or shared. We have no access to it.
+        and is never uploaded or shared by us. We have no access to it.
+        The App disables the Android system backup (cloud backup and device transfer) for this data,
+        so it is not copied to Google Drive or any other cloud service.
         You can delete this data at any time by clearing the App's storage in your device settings
         or by uninstalling the App. Once deleted, it cannot be recovered by us.
     </p>
@@ -76,7 +81,12 @@
     <h2>5. Permissions</h2>
     <p>
         If the App requests any device permissions, they are used solely to provide local features
-        on your device. Permissions are never used to collect or transmit data off your device.
+        on your device. The App requests no dangerous permissions (no location, camera, microphone,
+        contacts, storage or notification permission). The only permissions declared are the normal-level
+        <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>, together with the Google Play
+        <code>BILLING</code> permission, all of which are required by the Google Play Billing library that
+        powers the optional in-app purchase. They are not used by the App itself to collect or transmit
+        your data off your device.
     </p>
 
     <h2>6. Third-Party Services</h2>
@@ -143,8 +153,9 @@
     <h2>11. Security</h2>
     <p>
         Your data remains within the App's private storage, protected by the operating system's
-        application sandbox. Because no data is transmitted over the network, there is no risk of
-        interception in transit. Please note that no method of electronic storage is 100% secure,
+        application sandbox. Your data is not sent to us and is not uploaded to cloud services;
+        it leaves the device only when you choose to share a card, or when Google Play processes
+        a purchase on its own systems. Please note that no method of electronic storage is 100% secure,
         and the security of your device itself (screen lock, OS updates, etc.) is your responsibility.
     </p>
 
